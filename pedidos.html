@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agendar trabajo</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <nav class="nav">
+      <a class="navbar_logo" href="pedidos.html"
+        ><img src="../img/logo.jpeg" alt="" height="50" width="50" style="border-radius: 18px;"/></a>
+      <ul class="navbar_link">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="galeria.html">Galeria </a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+      <button class="nav_toggle" aria-label="Abrir menu">
+        <img src="../img/list.svg" alt="" />
+      </button>
+    </nav>
+
+    <section class="panel">
+      <h2>Agendar trabajo</h2>
+
+      <form id="formularioDatos" class="formulario">
+        <div class="campo"><label for="nombre">Nombre</label><input type="text" id="nombre" /></div>
+        <div class="campo"><label for="apellidos">Apellidos</label><input type="text" id="apellidos" /></div>
+        <div class="campo"><label for="fechaPedido">Fecha pedido</label><input type="date" id="fechaPedido" /></div>
+        <div class="campo"><label for="anticipo">Anticipo</label><input type="number" id="anticipo" min="0" /></div>
+        <div class="campo"><label for="restante">Restante</label><input type="number" id="restante" min="0" /></div>
+        <div class="campo"><label for="fechaEntrega">Fecha entrega</label><input type="date" id="fechaEntrega" /></div>
+        <div class="campo">
+          <label for="estatus">Estatus</label>
+          <select id="estatus">
+            <option>Pendiente</option>
+            <option>En proceso</option>
+            <option>Entregado</option>
+          </select>
+        </div>
+        <div class="campo ancho"><label for="descripcion">Descripción</label><input type="text" id="descripcion" /></div>
+        <button type="button" id="btnEnviar" class="btn-inf">Agregar trabajo</button>
+      </form>
+      <p id="mensaje" class="error"></p>
+    </section>
+
+    <section class="panel">
+      <h2>Trabajos pendientes</h2>
+      <div class="tabla-contenedor">
+        <table class="tabla-pedidos">
+          <thead>
+            <tr>
+              <th>Cliente</th>
+              <th>Fecha pedido</th>
+              <th>Anticipo</th>
+              <th>Restante</th>
+              <th>Fecha entrega</th>
+              <th>Descripción</th>
+              <th>Estatus</th>
+              <th>Acción</th>
+            </tr>
+          </thead>
+          <tbody id="tablaPedidos"></tbody>
+        </table>
+      </div>
+    </section>
+
+
+  </body>
+</html>
+<script src="./js/pedidos.js"></script>
+<script src="./js/ver_datos.js"></script>
