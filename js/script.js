@@ -1,8 +1,14 @@
-let x = document.getElementById("parrafo").textContent
+let titulo= document.getElementById("titulo");
+titulo.textContent="Golden Lens";
+titulo.style.fontFamily="Fantastic Beasts";
+titulo.style.color="white";
+titulo.style.fontSize="40px";
 
-mensaje="Cambiando el mensaje";
+let descripcion= document.getElementById("descripcion");
+descripcion.textContent="Nos alegra tenerte aquí. Explora nuestro trabajo en retratos, paisajes y eventos, creados con luz natural y atención a cada detalle.";
 
-x.textContent=mensaje;
-documen.getElementById("h2").textContent=mensaje
-console.log(x);
+
+
+
+
 
