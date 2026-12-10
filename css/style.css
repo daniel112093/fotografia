@@ -1,6 +1,11 @@
+html {
+   min-height: 100vh;
+}
 body {
-    background: linear-gradient(#053542, #00c6ff);
+    background: linear-gradient(#21373c, #003b4b);
+    margin: 0;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    min-height: 100vh;
 }
 
 .nav {
@@ -12,7 +17,7 @@ body {
     align-items: center;
     justify-content: space-between;
     padding: 16px 32px;
-    background: rgba(91, 109, 149, 0.85);
+    background:transparent;
     backdrop-filter: blur(8px);
     border-bottom: 1px solid rgba(255, 255, 255, 0.626);
 }
@@ -138,7 +143,7 @@ body {
 }
 
 .contenido {
-    background: linear-gradient(#053542, #8be6ff);
+   
     padding: 100px 20px;
     text-align: center;
 }
@@ -268,7 +273,7 @@ body {
     display: flex;
     align-items: start;
     margin-top: 20px;
-    background: #ffffff;
+    background: transparent;
     border-radius: 12px;
     border: 1px solid #e4e2db;
 }
@@ -327,11 +332,11 @@ body {
 .galeria h2{
     font-size: 22px;
     margin-bottom: 5px;
-    color: #002fc9;
+    color: #ced2dc;
 }
 
 .galeria p{
-    color: #0235ff;
+    color: #ffffff;
     margin-bottom: 20px;
 }
 
@@ -363,27 +368,252 @@ body {
 .contenedor-galeria img:hover{
     transform: scale(1.03);
 }
-.tabla-pedidos{
+
+
+.carrusel {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1px solid rgba(139, 230, 255, 0.5);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+}
+
+.carrusel-pista {
+  display: flex;
+  transition: transform 0.6s ease;
+}
+
+.diapositiva {
+  min-width: 100%;
+}
+
+.diapositiva img {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+  display: block;
+}
+
+.carrusel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(5, 53, 66, 0.75);
+  color: #ffffff;
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.carrusel-btn:hover { background: rgba(69, 71, 204, 0.9); }
+.carrusel-btn:focus-visible { outline: 3px solid #8be6ff; }
+.anterior { left: 12px; }
+.siguiente { right: 12px; }
+
+.carrusel-puntos {
+  position: absolute;
+  bottom: 14px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.punto {
+  width: 12px;
+  height: 12px;
+  padding: 0;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+.punto.activo { background: #8be6ff; border-color: #8be6ff; }
+
+@media (max-width: 720px) {
+  .diapositiva img { height: 260px; }
+  .carrusel-btn { width: 36px; height: 36px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carrusel-pista { transition: none; }
+}
+
+
+
+
+.panel {
+  width: 90%;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 28px;
+  background: rgba(5, 53, 66, 0.8);
+  border: 1px solid rgba(139, 230, 255, 0.5);
+  border-radius: 16px;
+  color: #e8f7fb;
+}
+
+.panel h2 {
+  margin-top: 0;
+  color: #ffffff;
+}
+
+/* ---------- FORMULARIO ---------- */
+.formulario {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  align-items: end;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.campo.ancho {
+  grid-column: 1 / -1;
+}
+
+.campo label {
+  font-size: 0.95rem;
+  color: #86cee4;
+}
+
+.campo input,
+.campo select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #8be6ff;
+  background: Transparent;
+  font-family: inherit;
+  font-size: 1rem;
+  color: #050202;
+}
+
+.campo input:focus,
+.campo select:focus {
+  outline: 3px solid #4547cc;
+}
+
+/* botón agregar (usa tu .btn-inf, solo se ajusta aquí) */
+.formulario .btn-inf {
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 12px;
+}
+
+/* mensaje de error */
+.error {
+  color: #ffb3b3;
+  font-size: 1rem;
+  min-height: 1.2em;
+  margin: 12px 0 0;
+}
+
+/* ---------- TABLA ---------- */
+.tabla-contenedor {
+  overflow-x: auto;
+}
+
+.tabla-pedidos {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+}
+
+.tabla-pedidos th {
+  border: 1px solid #22c1d3;
+  padding: 12px;
+  text-align: center;
+  background-color: rgb(25, 94, 244);
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.tabla-pedidos td {
+  border: 1px solid #d1d5db;
+  padding: 12px;
+  text-align: center;
+  background:  #034c60;
+  color: rgb(236, 234, 234);
+}
+
+/* botón borrar */
+.borrar {
+  background: #b3261e;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.borrar:hover {
+  background: #8c1d18;
+}
+
+/* ---------- RESPONSIVO: la tabla se vuelve tarjetas en celular ---------- */
+@media (max-width: 720px) {
+  .tabla-pedidos thead {
+    display: none;
+  }
+
+  .tabla-pedidos,
+  .tabla-pedidos tbody,
+  .tabla-pedidos tr,
+  .tabla-pedidos td {
+    display: block;
     width: 100%;
-    border-collapse: collapse;
-    font-family: Arial, sans-serif;
-}
+  }
 
- .tabla-pedidos th{
-    border: 1px solid #22c1d3;
-    padding: 12px;
-    text-align: center;
-    background-color: rgb(25, 94, 244);
-    color: black;
- }
-.tabla-pedidos td{
-    border: 1px solid #d1d5db;
-    padding: 12px;
-    text-align: center;
-    background: linear-gradient(to right, rgb(124, 124, 169), rgb(109, 123, 201));
-    color: rgb(236, 234, 234);
-}
+  .tabla-pedidos tr {
+    margin-bottom: 14px;
+    border-radius: 10px;
+    overflow: hidden;
+  }
 
-.tabla-pedidos th{
+  .tabla-pedidos td {
+    text-align: right;
+    position: relative;
+    padding-left: 50%;
+  }
+
+  .tabla-pedidos td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 12px;
     font-weight: bold;
+  }
+}
+.tabla-pedidos select {
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #8be6ff;
+  background: #f4fbfd;
+  font-family: inherit;
+  cursor: pointer;
+}
+.tabla-pedidos select {
+  padding: 6px;
+  border-radius: 6px;
+  font-size: 1rem;
+  border: 1px solid #580000;
+  background: Transparent;
+  color: #000000;
+  font-family: inherit;
+  cursor: pointer;
+}
+.borrar:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
 }
