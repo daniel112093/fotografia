@@ -209,26 +209,29 @@ body {
     align-items: center;
     justify-content: center;
 }
+.card-black {
+    background: linear-gradient(#053542, #8be6ff);
+    transform: rotateY(180deg);
+    color: #11dfe9;
+    font-weight: 300;
+    font-size: 1.25rem;
+    padding: 0;          /* quita el margen para que la imagen llegue al borde */
+    overflow: hidden;    /* recorta la imagen con las esquinas redondeadas */
+}
 
+.card-black img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;   /* llena toda la card sin deformarse */
+    display: block;
+}
 .card-front {
     background: linear-gradient(#053542, #8be6ff);
     box-shadow: 0px, 3px, 15px, rgb(3, 3, 3, 2.5);
 
 }
 
-.card-black {
-    background: linear-gradient(#053542, #8be6ff);
-    transform: rotateY(180deg);
-    color: #11dfe9;
-    font-weight: 300;
-    font-size: 1.25rem;     
-    img {
-        width: 250px;
-        height: 100%;
-        object-fit: cover;
-        border-radius: 12px;
-    }
-}
+
 
 .card-icon {
     width: 40px;
@@ -258,10 +261,7 @@ body {
     font-size: 1.25rem;
 }
 
-.card-black .card-text {
-    color: rgba(185, 3, 3, 0.8);
 
-}
 
 .equipo {
     display: grid;
