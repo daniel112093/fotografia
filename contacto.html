@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Golden Lens</title>
+    <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+    <nav class="nav">
+      <a class="navbar_logo" href="pedidos.html">
+        <img src="../img/logo.jpeg" alt="Golden Lens" height="50" width="50" style="border-radius: 18px;" />
+      </a>
+      <ul class="navbar_link">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+      <button class="nav_toggle" aria-label="Abrir menu">
+        <img src="../img/list.svg" alt="" />
+      </button>
+    </nav>
+
+    <section class="contenido">
+      <div class="contenido-inner">
+        <h2 id="titulo-contacto"></h2>
+        <p id="desc-contacto"></p>
+      </div>
+
+      <div class="contacto-grid">
+        <!-- Tarjeta de información del estudio -->
+        <div class="contacto-info">
+          <h3>Información del Estudio</h3>
+
+          <div class="dato-item">
+            <span class="dato-etiqueta">Ubicación</span>
+            <p id="info-ubicacion"></p>
+          </div>
+
+          <div class="dato-item">
+            <span class="dato-etiqueta">Teléfono / WhatsApp</span>
+            <p id="info-telefono"></p>
+          </div>
+
+          <div class="dato-item">
+            <span class="dato-etiqueta">Correo electrónico</span>
+            <p id="info-correo"></p>
+          </div>
+
+          <div class="dato-item">
+            <span class="dato-etiqueta">Horario de atención</span>
+            <p id="info-horario"></p>
+          </div>
+
+          <div class="mapa-contenedor">
+            <iframe
+              title="Ubicación Golden Lens"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=-101.205%2C19.695%2C-101.180%2C19.710&layer=mapnik"
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+
+        <!-- Formulario de mensaje -->
+        <form class="contacto-form" id="form-contacto" novalidate>
+          <h3>Envíanos un mensaje</h3>
+
+          <div class="campo">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" placeholder="Ej. Mariana López" required />
+          </div>
+
+          <div class="campo">
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" placeholder="tucorreo@ejemplo.com" required />
+          </div>
+
+          <div class="campo">
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" placeholder="Ej. 443 123 4567" />
+          </div>
+
+          
+          
+
+          <div class="campo">
+            <label for="mensaje">Comentario</label>
+            <textarea id="mensaje" rows="4" placeholder="comentario" required></textarea>
+          </div>
+
+          <button type="submit" class="btn-inf">Enviar mensaje</button>
+          <p class="mensaje-estado" id="estado-form"></p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-contenido">
+        <div class="footer-col">
+          <div class="footer-marca">
+            <img src="../img/logo.jpeg" alt="Golden Lens" height="44" width="44" />
+            <span>Golden Lens</span>
+          </div>
+          <p>Estudio fotográfico especializado en retratos, bodas, paisajes y sesiones comerciales.</p>
+        </div>
+        <div class="footer-col">
+          <p>Av. Madero Poniente #450, Centro, Morelia, Mich.</p>
+          <p>Lun - Sáb: 10:00 AM - 7:00 PM</p>
+        </div>
+      </div>
+      <div class="footer-base">
+        <p>&copy; 2026 Golden Lens Studio. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+</body>
+</html>
+
+    <script src="../js/contacto.js"></script>

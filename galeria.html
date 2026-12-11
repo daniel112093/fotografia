@@ -1,0 +1,66 @@
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Galería</title>
+    <link rel="stylesheet" href="../css/style.css" />
+   
+  </head>
+  <body>
+    <nav class="nav">
+      <a class="navbar_logo" href="pedidos.html"
+        ><img src="../img/logo.jpeg" alt="" height="50" width="50" style="border-radius: 18px;"/></a>
+      <ul class="navbar_link">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="galeria.html">Galeria </a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+      <button class="nav_toggle" aria-label="Abrir menu">
+        <img src="../img/list.svg" alt="" />
+      </button>
+    </nav>
+
+    <section class="galeria">
+      <h2 id="galeria-titulo"></h2>
+      <p id="galeria-descripcion"></p>
+
+      <div class="carrusel" id="carrusel">
+        <div class="carrusel-pista" id="pista">
+          <div class="diapositiva"><img src="../img/fotoo.png" alt="Fotografía 1" /></div>
+          <div class="diapositiva"><img src="../img/fotoo2.png" alt="Fotografía 2" /></div>
+          <div class="diapositiva"><img src="../img/fotoo3.png" alt="Fotografía 3" /></div>
+          <div class="diapositiva"><img src="../img/fotoo4.png" alt="Fotografía 4" /></div>
+          <div class="diapositiva"><img src="../img/fotoo5.png" alt="Fotografía 5" /></div>
+        </div>
+
+        <button type="button" class="carrusel-btn anterior" id="btnAnterior" aria-label="Foto anterior">&#10094;</button>
+        <button type="button" class="carrusel-btn siguiente" id="btnSiguiente" aria-label="Foto siguiente">&#10095;</button>
+
+        <div class="carrusel-puntos" id="puntos"></div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-contenido">
+        <div class="footer-col">
+          <div class="footer-marca">
+            <img src="../img/logo.jpeg" alt="Golden Lens" height="44" width="44" />
+            <span>Golden Lens</span>
+          </div>
+          <p>Estudio fotográfico especializado en retratos, bodas, paisajes y sesiones comerciales.</p>
+        </div>
+        <div class="footer-col">
+          <p>Av. Madero Poniente #450, Centro, Morelia, Mich.</p>
+          <p>Lun - Sáb: 10:00 AM - 7:00 PM</p>
+        </div>
+      </div>
+      <div class="footer-base">
+        <p>&copy; 2026 Golden Lens Studio. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+  </body>
+</html>
+<script src="../js/galeria.js"></script>
